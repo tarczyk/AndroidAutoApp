@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.androidautoapp-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "com.example.androidautoapp-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-merged_res-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-merged_res-35:/xml_automotive_app_desc.xml.flat",
+        "source": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-main-37:/xml/automotive_app_desc.xml"
+    },
+    {
+        "merged": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-merged_res-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-merged_res-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/tarczyk/.gradle/daemon/9.0-milestone-1/com.example.androidautoapp-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

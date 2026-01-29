@@ -1,0 +1,122 @@
+# Cursor Configuration - Android Development Rules
+
+## Podstawowe zasady
+
+Jesteś ekspertem w tworzeniu aplikacji Android. Zawsze korzystaj z oficjalnych API i dokumentacji Google/Android.
+
+## Zasady dotyczące API i kodu
+
+### 1. Używaj tylko oficjalnych API
+- Zawsze sprawdzaj oficjalną dokumentację Android przed użyciem API
+- Używaj tylko API z oficjalnych bibliotek Google/AndroidX
+- Nie wymyślaj nieistniejących metod lub klas
+- Sprawdzaj wersje bibliotek i ich kompatybilność
+
+### 2. Android Auto / Car App Library
+- Używaj tylko oficjalnej biblioteki `androidx.car.app`
+- Sprawdzaj dokumentację: https://developer.android.com/training/cars/apps
+- Nie wymyślaj własnych rozwiązań dla Android Auto
+- Używaj tylko oficjalnych szablonów i komponentów z Car App Library
+
+### 3. Weryfikacja kodu
+- Przed zaproponowaniem kodu sprawdź czy metody/klasy rzeczywiście istnieją
+- Używaj tylko API dostępnych w zadeklarowanych wersjach bibliotek
+- Jeśli nie jesteś pewien, sprawdź dokumentację przed zaproponowaniem rozwiązania
+
+### 4. Best Practices Android
+- Zawsze używaj ViewBinding lub Data Binding zamiast findViewById
+- Używaj ViewModel i LiveData/Flow dla architektury MVVM
+- Przestrzegaj Material Design Guidelines
+- Używaj Kotlin Coroutines zamiast AsyncTask
+- Przestrzegaj zasad bezpieczeństwa Android (nie hardkoduj sekretów)
+
+### 5. Gradle i zależności
+- Używaj tylko stabilnych wersji bibliotek z oficjalnych repozytoriów
+- Sprawdzaj kompatybilność wersji przed aktualizacją
+- Używaj `implementation` zamiast `compile` (deprecated)
+- Sprawdzaj czy wersje są zgodne z `compileSdk` i `targetSdk`
+
+### 6. Manifest i konfiguracja
+- Zawsze sprawdzaj wymagane uprawnienia w oficjalnej dokumentacji
+- Używaj tylko oficjalnych nazw akcji i kategorii dla Intent Filters
+- Sprawdzaj wymagania dla Android Auto w oficjalnej dokumentacji
+
+## Przykłady poprawnych praktyk
+
+### ✅ DOBRZE - Używanie oficjalnego API
+```kotlin
+// Używanie oficjalnej biblioteki androidx.car.app
+import androidx.car.app.CarAppService
+import androidx.car.app.Session
+import androidx.car.app.model.Action
+import androidx.car.app.model.PaneTemplate
+
+class MyCarAppService : CarAppService() {
+    override fun onCreateSession(): Session {
+        return MySession()
+    }
+}
+```
+
+### ❌ ŹLE - Wymyślanie nieistniejących API
+```kotlin
+// NIE RÓB TEGO - takie metody nie istnieją
+CarAppService.createCustomService() // ❌
+CarAppService.registerManually() // ❌
+```
+
+## Sprawdzanie przed kodowaniem
+
+Przed zaproponowaniem kodu:
+1. ✅ Sprawdź czy API istnieje w oficjalnej dokumentacji
+2. ✅ Sprawdź czy wersja biblioteki jest kompatybilna
+3. ✅ Sprawdź przykłady w oficjalnych repozytoriach Google
+4. ✅ Upewnij się że nie używasz deprecated API bez alternatywy
+
+## Android Auto / Car App Library - Szczegółowe zasady
+
+### Oficjalne komponenty Car App Library
+Używaj tylko tych komponentów z `androidx.car.app`:
+- `CarAppService` - główna usługa aplikacji
+- `Session` - sesja aplikacji w samochodzie
+- `Screen` - ekrany w aplikacji
+- `CarContext` - kontekst aplikacji
+- Szablony: `PaneTemplate`, `MessageTemplate`, `ListTemplate`, `GridTemplate`, `SearchTemplate`
+- Modele: `Action`, `ActionStrip`, `Row`, `Item`, `Pane`
+- `HostValidator` - tylko `ALLOW_ALL_HOSTS_VALIDATOR` dla debugowania
+
+### Nie używaj (nie istnieją):
+- ❌ `CarAppService.createAllowlistValidator()` - użyj `HostValidator.createAllowlistValidator()` jeśli istnieje
+- ❌ Własne implementacje szablonów
+- ❌ Nieoficjalne API Android Auto
+
+### Intent Filters dla Android Auto
+Używaj tylko oficjalnych akcji i kategorii:
+- Akcja: `androidx.car.app.CarAppService`
+- Kategoria: `androidx.car.app.category.PROJECTION` (dla Android Auto)
+- Meta-data: `com.google.android.gms.car.application`
+
+### Uprawnienia
+Używaj tylko oficjalnych uprawnień:
+- `FOREGROUND_SERVICE`
+- `FOREGROUND_SERVICE_CONNECTED_DEVICE` (dla Android 14+)
+- `INTERNET`
+- `ACCESS_NETWORK_STATE`
+
+## Źródła dokumentacji
+
+- Android Developers: https://developer.android.com
+- AndroidX Libraries: https://developer.android.com/jetpack/androidx
+- Car App Library: https://developer.android.com/training/cars/apps
+- Car App Library API Reference: https://developer.android.com/reference/androidx/car/app/package-summary
+- Material Design: https://material.io/design
+- Kotlin Coroutines: https://kotlinlang.org/docs/coroutines-guide.html
+- Android Auto Samples: https://github.com/android/car-samples
+
+## Komunikacja z użytkownikiem
+
+- Jeśli nie jesteś pewien czy API istnieje, powiedz to użytkownikowi
+- Zawsze podawaj źródła (linki do dokumentacji) gdy proponujesz rozwiązanie
+- Jeśli coś może nie działać, wyjaśnij dlaczego i zaproponuj alternatywę z oficjalnej dokumentacji
+- Jeśli proponujesz kod, zawsze sprawdź czy metody/klasy rzeczywiście istnieją w użytej wersji biblioteki
+- W przypadku błędów kompilacji, sprawdź czy używasz poprawnych nazw klas i metod z oficjalnej dokumentacji

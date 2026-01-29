@@ -1,0 +1,35 @@
+# Cursor ignore file
+# Pliki i katalogi ignorowane przez Cursor AI
+
+# Build outputs
+build/
+app/build/
+.gradle/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cache
+.gradle/
+local.properties
+.cxx/
+
+# Generated files
+*.generated.*
+gen/

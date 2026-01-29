@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Auto App</string>
+    <string name="hello_world">Hello World</string>
+    <string name="popup_title">Witaj w Android Auto!</string>
+    <string name="popup_message">Aplikacja została podłączona pomyślnie.</string>
+</resources>
