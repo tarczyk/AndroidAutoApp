@@ -7,6 +7,7 @@ Aplikacja Android Auto, która po podłączeniu wyświetla popup na ekranie samo
 - Automatyczne wyświetlenie popupu po podłączeniu do Android Auto
 - Przycisk "Hello World" dostępny na ekranie głównym
 - Popup potwierdzający kliknięcie przycisku
+- Wyświetlanie wersji aplikacji na ekranie telefonu i w Android Auto
 
 ## Wymagania
 
@@ -33,5 +34,19 @@ Aplikacja Android Auto, która po podłączeniu wyświetla popup na ekranie samo
 - `MainActivity.kt` - Główna aktywność aplikacji
 - `car/CarAppService.kt` - Usługa Android Auto
 - `car/CarAppSession.kt` - Sesja aplikacji w samochodzie
-- `car/HelloWorldScreen.kt` - Główny ekran z przyciskiem
-- `car/PopupScreen.kt` - Ekran popupu po kliknięciu
+- `car/HelloWorldScreen.kt` - Główny ekran z przyciskiem (PaneTemplate)
+- `car/PopupScreen.kt` - Ekran popupu po kliknięciu (MessageTemplate)
+
+## Dokumentacja
+
+- `STRUKTURA_TEMPLATE.md` - Wyjaśnienie gdzie są zaimplementowane template'y
+- `TESTOWANIE_LOKALNE.md` - Instrukcje testowania lokalnej aplikacji
+- `PODLACZENIE_URZADZENIA.md` - Instrukcje podłączania urządzenia
+
+## Build
+
+```bash
+./gradlew assembleDebug
+```
+
+APK znajduje się w: `app/build/outputs/apk/debug/`
