@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.androidautoapp-mergeDebugResources-33:/values-night-v8/values-night-v8.xml",
+            "outputFile": "com.example.androidautoapp-mergeDebugResources-35:/values-night-v8/values-night-v8.xml",
             "map": [
                 {
                     "source": "/Users/tarczyk/.gradle/caches/9.0-milestone-1/transforms/5e00f626b2b950af2f602e73584cc21f/transformed/material-1.11.0/res/values-night-v8/values-night-v8.xml",
@@ -21,17 +21,7 @@
                     }
                 },
                 {
-                    "source": "/Users/tarczyk/.gradle/caches/9.0-milestone-1/transforms/72dc5898472414b746e0141cdfb9007b/transformed/jetified-app-1.4.0/res/values-night-v8/values-night-v8.xml",
-                    "from": {
-                        "startLines": "2,3,4,5",
-                        "startColumns": "4,4,4,4",
-                        "startOffsets": "55,104,154,202",
-                        "endColumns": "48,49,47,50",
-                        "endOffsets": "99,149,197,248"
-                    }
-                },
-                {
-                    "source": "/Users/tarczyk/.gradle/caches/9.0-milestone-1/transforms/818440df55c5b22950fdce982f2f1b19/transformed/appcompat-1.6.1/res/values-night-v8/values-night-v8.xml",
+                    "source": "/Users/tarczyk/.gradle/caches/9.0-milestone-1/transforms/377d9e447818dacc7085c95bd6d48d2d/transformed/appcompat-1.7.0/res/values-night-v8/values-night-v8.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -45,6 +35,16 @@
                         "startOffsets": "253,323,407,491,587,689,791,3646",
                         "endColumns": "69,83,83,95,101,101,93,88",
                         "endOffsets": "318,402,486,582,684,786,880,3730"
+                    }
+                },
+                {
+                    "source": "/Users/tarczyk/.gradle/caches/9.0-milestone-1/transforms/5d74dfec12db9cc02c2520e887fd2028/transformed/jetified-app-1.7.0-beta02/res/values-night-v8/values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,104,154,202",
+                        "endColumns": "48,49,47,50",
+                        "endOffsets": "99,149,197,248"
                     }
                 }
             ]

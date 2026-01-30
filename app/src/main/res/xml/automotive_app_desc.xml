@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <automotiveApp>
+    <!-- Template dla MessageTemplate -->
     <uses name="template" />
-    <uses name="notification" />
+    <!-- Navigation dla geofence i alertów nad mapą -->
+    <uses name="navigation" />
 </automotiveApp>

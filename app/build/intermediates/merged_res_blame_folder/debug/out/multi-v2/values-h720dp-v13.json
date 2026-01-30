@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.androidautoapp-mergeDebugResources-33:/values-h720dp-v13/values-h720dp-v13.xml",
+            "outputFile": "com.example.androidautoapp-mergeDebugResources-35:/values-h720dp-v13/values-h720dp-v13.xml",
             "map": [
                 {
-                    "source": "/Users/tarczyk/.gradle/caches/9.0-milestone-1/transforms/818440df55c5b22950fdce982f2f1b19/transformed/appcompat-1.6.1/res/values-h720dp-v13/values-h720dp-v13.xml",
+                    "source": "/Users/tarczyk/.gradle/caches/9.0-milestone-1/transforms/377d9e447818dacc7085c95bd6d48d2d/transformed/appcompat-1.7.0/res/values-h720dp-v13/values-h720dp-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

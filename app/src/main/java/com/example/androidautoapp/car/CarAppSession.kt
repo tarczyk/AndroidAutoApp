@@ -5,6 +5,6 @@ import androidx.car.app.Session
 
 class CarAppSession : Session() {
     override fun onCreateScreen(intent: android.content.Intent): Screen {
-        return HelloWorldScreen(carContext)
+        return GpsTrackerScreen(carContext)
     }
 }

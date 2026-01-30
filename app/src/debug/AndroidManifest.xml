@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    
+    <!-- Dla buildów debugowych: usuń wymaganie uprawnienia CarAppService -->
+    <!-- To pozwala na testowanie lokalnych aplikacji w trybie deweloperskim -->
+    <!-- UWAGA: To rozwiązanie działa tylko dla debug buildów, nie dla release -->
+    <application>
+        <service
+            android:name=".car.CarAppService"
+            tools:remove="android:permission" />
+    </application>
+</manifest>

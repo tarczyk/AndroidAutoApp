@@ -1,4 +1,4 @@
-#Wed Jan 28 16:40:13 CET 2026
+#Fri Jan 30 22:29:53 CET 2026
 base.0=/Users/tarczyk/GitReposPriv/AndroidAutoApp/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
 base.1=/Users/tarczyk/GitReposPriv/AndroidAutoApp/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
 base.2=/Users/tarczyk/GitReposPriv/AndroidAutoApp/app/build/intermediates/dex/debug/mergeProjectDexDebug/8/classes.dex

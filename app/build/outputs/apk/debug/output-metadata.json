@@ -11,9 +11,9 @@
       "type": "SINGLE",
       "filters": [],
       "attributes": [],
-      "versionCode": 1,
-      "versionName": "1.0-1769614809291",
-      "outputFile": "AndroidAutoApp-v1.0-b1-debug-1769614809677.apk"
+      "versionCode": 3,
+      "versionName": "1.0",
+      "outputFile": "AndroidAutoApp-v1.0-b3.apk"
     }
   ],
   "elementType": "File"
